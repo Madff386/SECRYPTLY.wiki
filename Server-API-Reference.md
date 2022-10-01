@@ -11,7 +11,7 @@ See request body
 
 ### URL
 
-`POST /auth`
+`POST /api/v1/auth`
 
 ### Request Body Parameters
 
@@ -73,7 +73,7 @@ Get new json web token using refresh token with the need to use user credentials
 
 ### URL
 
-`POST /auth/refresh`
+`POST /api/v1/auth/refresh`
 
 ### Request Body Parameters
 
